@@ -112,6 +112,7 @@ Handle thousands of documents, PDFs, scanned files.
 | [AnyType](https://anytype.io) | Local-first workspace | Free |
 | [Craft](https://craft.do) | Beautiful native docs | Free / $10/mo |
 | [RemNote](https://remnote.com) | Thinking & learning tool | Free / $8/mo |
+| [ReMynd](https://remyndai.com/) | Local photographic memory for you and your AI agents | Freemium |
 
 ---
 
